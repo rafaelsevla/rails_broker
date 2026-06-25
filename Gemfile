@@ -16,7 +16,6 @@ gem "thruster", require: false
 gem "jbuilder", "~> 2.15"
 gem "rack-cors", "~> 3.0"
 gem "aasm", "~> 5.5"
-gem "cpf_cnpj", "~> 1.1"
 gem "faker", "~> 3.8"
 
 group :development, :test do
