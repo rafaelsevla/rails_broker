@@ -15,7 +15,7 @@ gem "kamal", require: false
 gem "thruster", require: false
 gem "jbuilder", "~> 2.15"
 gem "rack-cors", "~> 3.0"
-gem "aasm", "~> 5.5"
+gem "aasm", "~> 6.0"
 gem "faker", "~> 3.8"
 
 group :development, :test do
